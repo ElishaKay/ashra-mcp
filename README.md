@@ -2,6 +2,10 @@
 
 A Model Context Protocol server for Ashra.
 
+## Hosted deployment
+
+A hosted deployment is available on [Fronteir AI](https://fronteir.ai/mcp/getrupt-ashra-mcp).
+
 ## Usage
 
 Install dependencies:
